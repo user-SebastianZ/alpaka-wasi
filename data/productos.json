@@ -1,0 +1,14 @@
+[
+{"id":1,"nombre":"Chompa cuello alto alpaca","categoria":"Chompas y cardigans","color":"Crema","precio":280,"descripcion":"Chompa de cuello alto, tejida en fibra de alpaca para días fríos."},
+{"id":2,"nombre":"Cardigan trenzado","categoria":"Chompas y cardigans","color":"Gris","precio":320,"descripcion":"Cardigan abierto con tejido trenzado y botones al frente."},
+{"id":3,"nombre":"Chompa unisex diseño andino","categoria":"Chompas y cardigans","color":"Vino","precio":260,"descripcion":"Chompa unisex con guardas de inspiración andina."},
+{"id":4,"nombre":"Chalina doble faz","categoria":"Chalinas y ponchos","color":"Azul","precio":120,"descripcion":"Chalina con dos caras de color, se puede usar por ambos lados."},
+{"id":5,"nombre":"Poncho tejido","categoria":"Chalinas y ponchos","color":"Mostaza","precio":340,"descripcion":"Poncho amplio, tejido a mano, para abrigarse en la ciudad o el viaje."},
+{"id":6,"nombre":"Bufanda lisa","categoria":"Chalinas y ponchos","color":"Gris","precio":85,"descripcion":"Bufanda lisa y liviana, fácil de combinar."},
+{"id":7,"nombre":"Gorro con orejeras","categoria":"Accesorios","color":"Vino","precio":70,"descripcion":"Gorro con orejeras y cordones para protegerse del viento."},
+{"id":8,"nombre":"Guantes sin dedos","categoria":"Accesorios","color":"Crema","precio":55,"descripcion":"Guantes sin dedos que permiten usar el celular con abrigo."},
+{"id":9,"nombre":"Medias de alpaca","categoria":"Accesorios","color":"Azul","precio":38,"descripcion":"Medias gruesas de alpaca para el frío."},
+{"id":10,"nombre":"Manta de sofá","categoria":"Hogar","color":"Crema","precio":260,"descripcion":"Manta grande para el sofá o la cama."},
+{"id":11,"nombre":"Cojín tejido","categoria":"Hogar","color":"Mostaza","precio":90,"descripcion":"Funda de cojín tejida con diseño geométrico."},
+{"id":12,"nombre":"Camino de mesa","categoria":"Hogar","color":"Vino","precio":110,"descripcion":"Camino de mesa tejido para decorar comedor o sala."}
+]
